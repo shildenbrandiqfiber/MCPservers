@@ -1,0 +1,2 @@
+[console_scripts]
+calix-smx-mcp = server:mcp.run

@@ -1,0 +1,9 @@
+pyproject.toml
+V2smxapi/smxapicli.py
+V2smxapi/TEST/smxapicli.py
+calix_smx_mcp.egg-info/PKG-INFO
+calix_smx_mcp.egg-info/SOURCES.txt
+calix_smx_mcp.egg-info/dependency_links.txt
+calix_smx_mcp.egg-info/entry_points.txt
+calix_smx_mcp.egg-info/requires.txt
+calix_smx_mcp.egg-info/top_level.txt
