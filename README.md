@@ -62,3 +62,16 @@
     }                                                       
   }
 
+
+
+## To Install System Wide
+
+  claude mcp add calix-smx \                                                                                            
+    -s user \                                                                                                           
+    -e SMX_HOST=<smx-server-ip> \                             
+    -e SMX_PORT=18443 \                                                                                                 
+    -e SMX_USERNAME=smxapi \                                                                                            
+    -e SMX_PASSWORD=yourpassword \
+    -e SMX_VERIFY_SSL=false \                                                                                           
+    -- calix-smx-mcp                                        
+
