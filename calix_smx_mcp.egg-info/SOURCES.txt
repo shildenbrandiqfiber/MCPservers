@@ -1,5 +1,7 @@
 README.md
 pyproject.toml
+server.py
+smx_client.py
 V2smxapi/smxapicli.py
 V2smxapi/TEST/smxapicli.py
 calix_smx_mcp.egg-info/PKG-INFO

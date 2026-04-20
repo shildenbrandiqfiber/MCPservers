@@ -1,1 +1,2 @@
-V2smxapi
+server
+smx_client
